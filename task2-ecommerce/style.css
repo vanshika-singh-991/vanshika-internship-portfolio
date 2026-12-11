@@ -578,6 +578,7 @@ body {
   font-size: 14px;
   outline: none;
   background: var(--surface-container-lowest);
+  color: var(--on-surface);
 }
 
 .confirmation-box {

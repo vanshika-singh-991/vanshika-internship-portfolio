@@ -149,12 +149,12 @@ function updateCartUI() {
     cartItemsList.innerHTML = `<p class="empty-msg">Your shopping bag is empty.</p>`;
   } else {
     cartItemsList.innerHTML = cart.map(item => `
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #e5e5ea;">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--outline-variant);">
         <div>
-          <div style="font-weight:600;font-size:14px;color:#1d1d1f;">${item.name}</div>
-          <div style="color:#6e6e73;font-size:12px;">₹${item.price}.00 &times; ${item.qty}</div>
+          <div style="font-weight:600;font-size:14px;color:var(--on-surface);">${item.name}</div>
+          <div style="color:var(--on-surface-variant);font-size:12px;">₹${item.price}.00 &times; ${item.qty}</div>
         </div>
-        <button onclick="removeFromCart(${item.id})" style="background:none;border:none;color:#ff3b30;cursor:pointer;font-size:18px;padding:4px 8px;">&times;</button>
+        <button onclick="removeFromCart(${item.id})" style="background:none;border:none;color:var(--error);cursor:pointer;font-size:18px;padding:4px 8px;">&times;</button>
       </div>
     `).join("");
   }
